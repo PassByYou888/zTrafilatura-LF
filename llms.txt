@@ -1,0 +1,36 @@
+# zTrafilatura-LF
+
+> trafilatura 2.4.0 web text extraction exposed to Pascal (and future languages) through LingoFuse. App "Trafilatura", endpoint ipc:trafilatura, JSON envelope v1.
+
+## What it provides
+
+- `trafilatura.extract`: main text extraction from URL, URL list (up to 50) or raw HTML; outputs txt, markdown, json, xml, xmltei, csv.
+- `trafilatura.metadata`: title, author, date, sitename, hostname, description, categories, tags, license, fingerprint.
+- `trafilatura.links`: anchor scanning with regex filter and same-domain option.
+- `trafilatura.feeds`: RSS/Atom feed declaration discovery from HTML.
+- `trafilatura.html2txt`: offline HTML to plain text.
+- Zero-copy blob transport for large results: spool file + SHA-256 + Windows file mapping in Pascal.
+- Seven Pascal client units under `clients/pascal/`; FPC 3.2.2 and Delphi 37 compatible.
+
+## Demos
+
+- 8 Lazarus/FPC demos: 1510 CLI, 1511 Studio, 1512 Reader, 1513 Meta, 1514 LinkFeed, 1515 Batch, 1516 Cleaner, 1517 Blob.
+- 1 Delphi compatibility demo: 1518 Compat.
+- Demo sources and real screenshots: `demos/pascal/`.
+- Demo evidence: 1510 CLI `SUMMARY passed=9/9`; 1511-1517 exit code 0 with `DEMO_OK`; 1518 prints `DELPHI_COMPAT_OK`.
+
+## Entry points
+
+- `README.md` / `README_en.md`: overview, API summary, build steps, statistics, screenshots.
+- `docs/API.md`: request/response fields and error codes.
+- `docs/PASCAL_CLIENT.md`: Pascal units, facade, blob usage, compile notes.
+- `docs/BUILD_AND_RUN.md`: environment, service start, smoke, demo build/run commands.
+- `docs/ECOSYSTEM.md`: position among zCrawl-LF, zScrapling-LF and trafilatura.
+- `THIRD_PARTY_NOTICES.md`: licenses and runtime dependencies.
+- `tests/lf_client_smoke.py`: 13-check service smoke.
+
+## Dependency boundaries
+
+- Python: trafilatura 2.4.0 plus pip dependencies; no GPU, no model weights.
+- LingoFuse runtime DLLs and Python package are local installations, not committed.
+- Pascal demos need FPC 3.2.2, Lazarus LCL and local Z core units; Delphi 37 is optional for 1518.

@@ -1,0 +1,9 @@
+{
+  "app": "Trafilatura",
+  "endpoint": "ipc:trafilatura",
+  "version": "0.1.0",
+  "max_parallel": 3,
+  "job_timeout_s": 120,
+  "user_agent": "zTrafilatura-LF/0.1 (+https://github.com/PassByYou888/zTrafilatura-LF)",
+  "version_note": "0.1.0 - Trafilatura 2.4.0 backend"
+}

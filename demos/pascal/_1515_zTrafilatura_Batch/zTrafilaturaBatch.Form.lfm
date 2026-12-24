@@ -1,0 +1,141 @@
+object frmTrafilaturaBatch: TfrmTrafilaturaBatch
+  Left = 0
+  Top = 0
+  Caption = 'zTrafilatura-LF Batch Desk - 多网址批量提取工作台'
+  ClientHeight = 720
+  ClientWidth = 1000
+  Color = 16448250
+  Font.Height = -19
+  Font.Name = 'Microsoft YaHei UI'
+  OnCreate = FormCreate
+  OnDestroy = FormDestroy
+  Position = poScreenCenter
+  LCLVersion = '3.0'
+  object pnlHeader: TPanel
+    Left = 0
+    Top = 0
+    Width = 1000
+    Height = 88
+    Align = alTop
+    BevelOuter = bvNone
+    Color = 16120043
+    TabOrder = 0
+    object lblTitle: TLabel
+      Left = 24
+      Top = 12
+      Width = 560
+      Height = 36
+      Caption = 'zTrafilatura-LF Batch Desk'
+      Font.Height = -30
+      Font.Style = [fsBold]
+      ParentColor = False
+      ParentFont = False
+    end
+    object lblSub: TLabel
+      Left = 24
+      Top = 54
+      Width = 900
+      Height = 22
+      Caption = '一次提交多个网址，服务端并发抓取与抽取，返回整批结果并保存 JSON'
+      Font.Height = -16
+      Font.Color = 7368816
+      ParentColor = False
+      ParentFont = False
+    end
+  end
+  object pnlBody: TPanel
+    Left = 0
+    Top = 88
+    Width = 1000
+    Height = 632
+    Align = alClient
+    BevelOuter = bvNone
+    Color = 16448250
+    TabOrder = 1
+    object lblUrls: TLabel
+      Left = 24
+      Top = 12
+      Width = 260
+      Height = 22
+      Caption = '网址列表（每行一个）'
+      ParentColor = False
+    end
+    object memUrls: TMemo
+      Left = 24
+      Top = 42
+      Width = 620
+      Height = 104
+      Font.Height = -16
+      Font.Name = 'Consolas'
+      ParentFont = False
+      ScrollBars = ssBoth
+      TabOrder = 0
+      WordWrap = False
+    end
+    object lblFormat: TLabel
+      Left = 668
+      Top = 14
+      Width = 110
+      Height = 22
+      Caption = '输出格式'
+      ParentColor = False
+    end
+    object cboFormat: TComboBox
+      Left = 668
+      Top = 42
+      Width = 130
+      Height = 34
+      ItemHeight = 0
+      Items.Strings = (
+        'txt'
+        'markdown'
+        'json')
+      ItemIndex = 1
+      Style = csDropDownList
+      TabOrder = 1
+    end
+    object btnRun: TButton
+      Left = 812
+      Top = 38
+      Width = 164
+      Height = 42
+      Caption = '开始批处理'
+      Default = True
+      OnClick = btnRunClick
+      TabOrder = 2
+    end
+    object lblStatus: TLabel
+      Left = 24
+      Top = 160
+      Width = 952
+      Height = 24
+      Caption = '就绪：编辑网址列表后点击开始'
+      Font.Height = -18
+      Font.Style = [fsBold]
+      Font.Color = 1973790
+      ParentColor = False
+      ParentFont = False
+    end
+    object memLog: TMemo
+      Left = 24
+      Top = 194
+      Width = 952
+      Height = 392
+      Anchors = [akLeft, akTop, akRight, akBottom]
+      Font.Height = -16
+      Font.Name = 'Consolas'
+      ParentFont = False
+      ReadOnly = True
+      ScrollBars = ssBoth
+      TabOrder = 3
+      WordWrap = False
+    end
+  end
+  object tmrAuto: TTimer
+    Enabled = False
+    Interval = 400
+    OnTimer = tmrAutoTimer
+    Left = 952
+    Top = 16
+  end
+end

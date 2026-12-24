@@ -1,0 +1,170 @@
+object frmTrafilaturaStudio: TfrmTrafilaturaStudio
+  Left = 0
+  Top = 0
+  Caption = 'zTrafilatura-LF Studio - 网页正文抽取工作台（LingoFuse）'
+  ClientHeight = 700
+  ClientWidth = 1000
+  Color = 16448250
+  Font.Height = -19
+  Font.Name = 'Microsoft YaHei UI'
+  OnCreate = FormCreate
+  OnDestroy = FormDestroy
+  Position = poScreenCenter
+  LCLVersion = '3.0'
+  object pnlHeader: TPanel
+    Left = 0
+    Top = 0
+    Width = 1000
+    Height = 88
+    Align = alTop
+    BevelOuter = bvNone
+    Color = 16053492
+    TabOrder = 0
+    object lblTitle: TLabel
+      Left = 24
+      Top = 12
+      Width = 520
+      Height = 36
+      Caption = 'zTrafilatura-LF Studio'
+      Font.Height = -30
+      Font.Name = 'Microsoft YaHei UI'
+      Font.Style = [fsBold]
+      ParentColor = False
+      ParentFont = False
+    end
+    object lblSub: TLabel
+      Left = 24
+      Top = 54
+      Width = 840
+      Height = 22
+      Caption = '网页正文抽取与元数据工作台：trafilatura 2.4.0 + LingoFuse IPC（App "Trafilatura"，ipc:trafilatura）'
+      Font.Height = -16
+      Font.Color = 7368816
+      ParentColor = False
+      ParentFont = False
+    end
+  end
+  object pnlBody: TPanel
+    Left = 0
+    Top = 88
+    Width = 1000
+    Height = 612
+    Align = alClient
+    BevelOuter = bvNone
+    Color = 16448250
+    TabOrder = 1
+    object lblUrl: TLabel
+      Left = 24
+      Top = 16
+      Width = 80
+      Height = 22
+      Caption = '目标网址'
+      ParentColor = False
+    end
+    object edtUrl: TEdit
+      Left = 24
+      Top = 42
+      Width = 640
+      Height = 34
+      TabOrder = 0
+      Text = 'https://www.gutenberg.org/about/'
+    end
+    object lblMode: TLabel
+      Left = 696
+      Top = 16
+      Width = 80
+      Height = 22
+      Caption = '工作模式'
+      ParentColor = False
+    end
+    object cboMode: TComboBox
+      Left = 696
+      Top = 42
+      Width = 280
+      Height = 34
+      ItemHeight = 0
+      Items.Strings = (
+        '正文提取（extract）'
+        '元数据（metadata）'
+        '链接扫描（links）'
+        'Feed 发现（feeds）'
+        '离线 HTML 清洗（html2txt）')
+      ItemIndex = 0
+      Style = csDropDownList
+      TabOrder = 1
+    end
+    object lblFormat: TLabel
+      Left = 24
+      Top = 90
+      Width = 110
+      Height = 22
+      Caption = '输出格式'
+      ParentColor = False
+    end
+    object cboFormat: TComboBox
+      Left = 140
+      Top = 86
+      Width = 160
+      Height = 34
+      ItemHeight = 0
+      Items.Strings = (
+        'txt'
+        'markdown'
+        'json')
+      ItemIndex = 1
+      Style = csDropDownList
+      TabOrder = 2
+    end
+    object chkBlob: TCheckBox
+      Left = 330
+      Top = 90
+      Width = 300
+      Height = 28
+      Caption = '使用零拷贝 Blob（仅 extract）'
+      TabOrder = 3
+    end
+    object btnRun: TButton
+      Left = 696
+      Top = 84
+      Width = 280
+      Height = 44
+      Caption = '开始工作'
+      Default = True
+      OnClick = btnRunClick
+      TabOrder = 4
+    end
+    object lblStatus: TLabel
+      Left = 24
+      Top = 142
+      Width = 952
+      Height = 24
+      Caption = '就绪：等待开始'
+      Font.Height = -18
+      Font.Style = [fsBold]
+      Font.Color = 1973790
+      ParentColor = False
+      ParentFont = False
+    end
+    object memLog: TMemo
+      Left = 24
+      Top = 176
+      Width = 952
+      Height = 410
+      Anchors = [akLeft, akTop, akRight, akBottom]
+      Font.Height = -16
+      Font.Name = 'Consolas'
+      ParentFont = False
+      ReadOnly = True
+      ScrollBars = ssBoth
+      TabOrder = 5
+      WordWrap = False
+    end
+  end
+  object tmrAuto: TTimer
+    Enabled = False
+    Interval = 400
+    OnTimer = tmrAutoTimer
+    Left = 928
+    Top = 16
+  end
+end

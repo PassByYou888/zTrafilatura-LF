@@ -1,0 +1,126 @@
+object frmTrafilaturaMeta: TfrmTrafilaturaMeta
+  Left = 0
+  Top = 0
+  Caption = 'zTrafilatura-LF Metadata Inspector - 页面元数据检查器'
+  ClientHeight = 660
+  ClientWidth = 980
+  Color = 16448250
+  Font.Height = -19
+  Font.Name = 'Microsoft YaHei UI'
+  OnCreate = FormCreate
+  OnDestroy = FormDestroy
+  Position = poScreenCenter
+  LCLVersion = '3.0'
+  object pnlHeader: TPanel
+    Left = 0
+    Top = 0
+    Width = 980
+    Height = 88
+    Align = alTop
+    BevelOuter = bvNone
+    Color = 15923779
+    TabOrder = 0
+    object lblTitle: TLabel
+      Left = 24
+      Top = 12
+      Width = 560
+      Height = 36
+      Caption = 'zTrafilatura-LF Metadata Inspector'
+      Font.Height = -30
+      Font.Style = [fsBold]
+      ParentColor = False
+      ParentFont = False
+    end
+    object lblSub: TLabel
+      Left = 24
+      Top = 54
+      Width = 860
+      Height = 22
+      Caption = '读取页面 title、author、date、sitename、hostname、description、tags 等结构化元数据'
+      Font.Height = -16
+      Font.Color = 7368816
+      ParentColor = False
+      ParentFont = False
+    end
+  end
+  object pnlBody: TPanel
+    Left = 0
+    Top = 88
+    Width = 980
+    Height = 572
+    Align = alClient
+    BevelOuter = bvNone
+    Color = 16448250
+    TabOrder = 1
+    object lblUrl: TLabel
+      Left = 24
+      Top = 14
+      Width = 80
+      Height = 22
+      Caption = '页面网址'
+      ParentColor = False
+    end
+    object edtUrl: TEdit
+      Left = 24
+      Top = 42
+      Width = 700
+      Height = 34
+      TabOrder = 0
+      Text = 'https://www.gutenberg.org/about/'
+    end
+    object btnRun: TButton
+      Left = 740
+      Top = 40
+      Width = 216
+      Height = 42
+      Caption = '检查元数据'
+      Default = True
+      OnClick = btnRunClick
+      TabOrder = 1
+    end
+    object lblStatus: TLabel
+      Left = 24
+      Top = 94
+      Width = 932
+      Height = 24
+      Caption = '就绪：输入网址后点击检查'
+      Font.Height = -18
+      Font.Style = [fsBold]
+      Font.Color = 1973790
+      ParentColor = False
+      ParentFont = False
+    end
+    object lblHint: TLabel
+      Left = 24
+      Top = 128
+      Width = 932
+      Height = 22
+      Caption = '下方为 trafilatura.extract_metadata 返回的原始字段，可直接核对 title / date / sitename 等值'
+      Font.Height = -16
+      Font.Color = 7368816
+      ParentColor = False
+      ParentFont = False
+    end
+    object memMeta: TMemo
+      Left = 24
+      Top = 162
+      Width = 932
+      Height = 386
+      Anchors = [akLeft, akTop, akRight, akBottom]
+      Font.Height = -16
+      Font.Name = 'Consolas'
+      ParentFont = False
+      ReadOnly = True
+      ScrollBars = ssBoth
+      TabOrder = 2
+      WordWrap = True
+    end
+  end
+  object tmrAuto: TTimer
+    Enabled = False
+    Interval = 400
+    OnTimer = tmrAutoTimer
+    Left = 920
+    Top = 16
+  end
+end

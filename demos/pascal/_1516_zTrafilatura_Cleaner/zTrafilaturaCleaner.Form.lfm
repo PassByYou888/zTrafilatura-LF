@@ -1,0 +1,139 @@
+object frmTrafilaturaCleaner: TfrmTrafilaturaCleaner
+  Left = 0
+  Top = 0
+  Caption = 'zTrafilatura-LF Offline Cleaner - 离线 HTML 清洗器'
+  ClientHeight = 720
+  ClientWidth = 1000
+  Color = 16448250
+  Font.Height = -19
+  Font.Name = 'Microsoft YaHei UI'
+  OnCreate = FormCreate
+  OnDestroy = FormDestroy
+  Position = poScreenCenter
+  LCLVersion = '3.0'
+  object pnlHeader: TPanel
+    Left = 0
+    Top = 0
+    Width = 1000
+    Height = 88
+    Align = alTop
+    BevelOuter = bvNone
+    Color = 16444636
+    TabOrder = 0
+    object lblTitle: TLabel
+      Left = 24
+      Top = 12
+      Width = 640
+      Height = 36
+      Caption = 'zTrafilatura-LF Offline HTML Cleaner'
+      Font.Height = -30
+      Font.Style = [fsBold]
+      ParentColor = False
+      ParentFont = False
+    end
+    object lblSub: TLabel
+      Left = 24
+      Top = 54
+      Width = 900
+      Height = 22
+      Caption = '不联网的本地 HTML 清洗示例：粘贴 HTML，调用 trafilatura.html2txt 输出去标签与压缩后的纯文本'
+      Font.Height = -16
+      Font.Color = 7368816
+      ParentColor = False
+      ParentFont = False
+    end
+  end
+  object pnlBody: TPanel
+    Left = 0
+    Top = 88
+    Width = 1000
+    Height = 632
+    Align = alClient
+    BevelOuter = bvNone
+    Color = 16448250
+    TabOrder = 1
+    object lblHint: TLabel
+      Left = 24
+      Top = 12
+      Width = 952
+      Height = 22
+      Caption = '整段 HTML 会被转为可读纯文本；如需去除导航与页脚等样板，请使用 extract 模式'
+      Font.Height = -16
+      Font.Color = 7368816
+      ParentColor = False
+      ParentFont = False
+    end
+    object lblHtml: TLabel
+      Left = 24
+      Top = 46
+      Width = 240
+      Height = 22
+      Caption = '原始 HTML 输入'
+      ParentColor = False
+    end
+    object memHtml: TMemo
+      Left = 24
+      Top = 76
+      Width = 952
+      Height = 190
+      Anchors = [akLeft, akTop, akRight]
+      Font.Height = -16
+      Font.Name = 'Consolas'
+      ParentFont = False
+      ScrollBars = ssBoth
+      TabOrder = 0
+      WordWrap = False
+    end
+    object btnRun: TButton
+      Left = 24
+      Top = 282
+      Width = 200
+      Height = 42
+      Caption = '清洗为纯文本'
+      Default = True
+      OnClick = btnRunClick
+      TabOrder = 1
+    end
+    object lblStatus: TLabel
+      Left = 244
+      Top = 290
+      Width = 732
+      Height = 24
+      Caption = '就绪：粘贴 HTML 后点击清洗'
+      Font.Height = -18
+      Font.Style = [fsBold]
+      Font.Color = 1973790
+      ParentColor = False
+      ParentFont = False
+    end
+    object lblText: TLabel
+      Left = 24
+      Top = 340
+      Width = 240
+      Height = 22
+      Caption = '清洗后的纯文本'
+      ParentColor = False
+    end
+    object memText: TMemo
+      Left = 24
+      Top = 370
+      Width = 952
+      Height = 212
+      Anchors = [akLeft, akTop, akRight, akBottom]
+      Font.Height = -17
+      Font.Name = 'Consolas'
+      ParentFont = False
+      ReadOnly = True
+      ScrollBars = ssBoth
+      TabOrder = 2
+      WordWrap = True
+    end
+  end
+  object tmrAuto: TTimer
+    Enabled = False
+    Interval = 400
+    OnTimer = tmrAutoTimer
+    Left = 960
+    Top = 16
+  end
+end
