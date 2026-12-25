@@ -63,7 +63,7 @@ powershell -File demos\pascal\build_demo.ps1
 - `trafilatura_lf_service.py`：LingoFuse 服务入口（App `Trafilatura`）。
 - `src\trafilaturalf\`：`config.py`、`proto.py`、`rules.py`、`worker.py`（trafilatura 子进程）、`engine.py`（任务队列、信号量并发、超时、spool 清理）、`lfbridge.py`。
 - `clients\pascal\`：`Trafilatura.Types`、`Trafilatura.Json`、`Trafilatura.Protocol`、`Trafilatura.Client`、`Trafilatura.Blob`、`Trafilatura.Service.Manager`、`Trafilatura.Facade` 与 `lf\` 绑定。
-- `demos\pascal\`：8 个 Lazarus/FPC Demo（1510–1517）、1 个 Delphi 兼容示例（1518）、共享 Demo Kit、实跑截图与说明。
+- `demos\pascal\`：12 个 Lazarus/FPC Demo（1510–1517、1581–1584）、1 个 Delphi 兼容示例（1518）、共享 Demo Kit、实跑截图与说明。
 - `docs\`：`API.md`、`PASCAL_CLIENT.md`、`BUILD_AND_RUN.md`、`ECOSYSTEM.md`。
 - `tests\lf_client_smoke.py`：13 项服务冒烟。
 - `scripts\start_service.ps1`、`source-data\`、`requirements\`、`LICENSES\`、`THIRD_PARTY_NOTICES.md`、`LICENSE`、`llms.txt`。

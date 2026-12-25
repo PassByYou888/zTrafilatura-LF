@@ -45,3 +45,21 @@ _1510_zTrafilatura_CLI.exe --mode=blob
 ## 本次实跑记录
 
 2026-12-25 在 Windows 工作站上编译并运行：1510 CLI `SUMMARY passed=9/9`，1511–1517 七个图形 Demo 全部退出码 0 且日志 `DEMO_OK`，1518 Delphi 兼容 Demo 退出码 0 且输出 `DELPHI_COMPAT_OK`。截图位于 `screenshots\`，结果与日志位于 `Binary\`。
+
+
+## 2026-12-25 补充实际应用 Demo（1581–1584，实跑与截图）
+
+本次全部新增 Demo 均按知识库 UI 刚性红线用 `.lfm` + `.pas` 成对实现（`{$R *.lfm}`、`Application.Scaled := False`、正文 `Font.Height = -16`），全部经 `lazbuild` 编译并通过 `--auto` 实跑，日志末尾 `DEMO_OK`；截图为真实窗口 PNG（归档在 `screenshots\`），业务导出文件写在 Q 盘工作副本的 `Binary\`。
+
+- **1581 `_1581_zTrafilatura_ArticleDossier`** — 文章档案：抽取 Project Gutenberg 正文并生成档案；实跑：《Project Gutenberg》正文 1463 字符，已生成档案；截图 `screenshots\1581_zTrafilatura_ArticleDossier.png`。
+- **1582 `_1582_zTrafilatura_MarkdownVault`** — Markdown 资料库：批量抽取 3 篇文章为 Markdown；实跑：归档 3 篇 Markdown，总正文 6851 字符；截图 `screenshots\1582_zTrafilatura_MarkdownVault.png`。
+- **1583 `_1583_zTrafilatura_SeoLinkMatrix`** — SEO 链接矩阵：站内/站外/独立域名统计；实跑：站内 21 / 站外 22 / 独立域名 2；截图 `screenshots\1583_zTrafilatura_SeoLinkMatrix.png`。
+- **1584 `_1584_zTrafilatura_PrecisionBench`** — 抽取精度对比：default / precision / recall 三模式；实跑：default 4250 字符，precision 3955 字符，recall 4250 字符；截图 `screenshots\1584_zTrafilatura_PrecisionBench.png`。
+
+常用运行方式（示例）：
+
+```powershell
+.\Binary\_1581_zTrafilatura_ArticleDossier.exe --auto --base=<demo-dir> --json=result.json --log=run.log --shot=screen.png
+```
+
+每个新增 GUI Demo 都接受 `--auto --base=<demo-dir> --json=<result.json> --log=<run.log> --shot=<screen.png>`，并支持 `--url=` / `--input1=` / `--extra=` / `--input2=` 覆盖默认输入；默认值均指向可访问的真实公开站点，可直接点击窗口按钮复跑。

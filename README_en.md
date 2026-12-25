@@ -61,7 +61,7 @@ Error codes: `BAD_REQUEST`, `INVALID_URL`, `INVALID_RULE`, `BACKEND_UNAVAILABLE`
 - `trafilatura_lf_service.py`: LingoFuse service entry (app `Trafilatura`).
 - `src\trafilaturalf\`: `config.py`, `proto.py`, `rules.py`, `worker.py`, `engine.py`, `lfbridge.py`.
 - `clients\pascal\`: `Trafilatura.Types`, `Trafilatura.Json`, `Trafilatura.Protocol`, `Trafilatura.Client`, `Trafilatura.Blob`, `Trafilatura.Service.Manager`, `Trafilatura.Facade` and `lf\` bindings.
-- `demos\pascal\`: eight Lazarus/FPC demos (1510-1517), one Delphi compatibility demo (1518), shared demo kit, real screenshots and notes.
+- `demos\pascal\`: twelve Lazarus/FPC demos (1510-1517, 1581-1584), one Delphi compatibility demo (1518), shared demo kit, real screenshots and notes.
 - `docs\`: `API.md`, `PASCAL_CLIENT.md`, `BUILD_AND_RUN.md`, `ECOSYSTEM.md`.
 - `tests\lf_client_smoke.py`: 13-check service smoke.
 - `scripts\start_service.ps1`, `source-data\`, `requirements\`, `LICENSES\`, `THIRD_PARTY_NOTICES.md`, `LICENSE`, `llms.txt`.

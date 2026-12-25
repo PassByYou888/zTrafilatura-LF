@@ -47,7 +47,11 @@ $projects = @(
     '_1514_zTrafilatura_LinkFeed\zTrafilatura_LinkFeed.lpi',
     '_1515_zTrafilatura_Batch\zTrafilatura_Batch.lpi',
     '_1516_zTrafilatura_Cleaner\zTrafilatura_Cleaner.lpi',
-    '_1517_zTrafilatura_Blob\zTrafilatura_Blob.lpi'
+    '_1517_zTrafilatura_Blob\zTrafilatura_Blob.lpi',
+    '_1581_zTrafilatura_ArticleDossier\_1581_zTrafilatura_ArticleDossier.lpi',
+    '_1582_zTrafilatura_MarkdownVault\_1582_zTrafilatura_MarkdownVault.lpi',
+    '_1583_zTrafilatura_SeoLinkMatrix\_1583_zTrafilatura_SeoLinkMatrix.lpi',
+    '_1584_zTrafilatura_PrecisionBench\_1584_zTrafilatura_PrecisionBench.lpi'
 )
 Push-Location $root
 try {
