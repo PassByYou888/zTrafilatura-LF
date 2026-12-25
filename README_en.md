@@ -1,5 +1,9 @@
 # zTrafilatura-LF
 
+> **Z-series open-source navigation**: this project is part of the Z-series open-source ecosystem. Project entry [zpascal.net](https://zpascal.net) · Capability and download overview [zpascal.net](https://zpascal.net/) · Desktop workbench [Z-Studio](https://zpascal.net/zstudio.html) · GitHub [@PassByYou888](https://github.com/PassByYou888) · Feedback [Issues](https://github.com/PassByYou888/zTrafilatura-LF/issues)
+
+> Chinese version: [README.md](README.md) | English version: [README_en.md](README_en.md)
+
 Bring **trafilatura 2.4.0** web text extraction into **Pascal** through **LingoFuse**. The server speaks a fixed JSON v1 protocol (app `Trafilatura`, endpoint `ipc:trafilatura`). Pascal is the only client today; the same protocol leaves room for 30+ languages later.
 
 ## What it does
