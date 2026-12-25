@@ -26,7 +26,7 @@
       <Filename Value="..\Binary\_1510_zTrafilatura_CLI"/>
     </Target>
     <SearchPaths>
-      <OtherUnitFiles Value="..\Common;..\Temp\zcore"/>
+      <OtherUnitFiles Value="..\Common;..\zcore"/>
       <UnitOutputDirectory Value="..\Temp\dcu\_1510_zTrafilatura_CLI"/>
     </SearchPaths>
     <Linking>

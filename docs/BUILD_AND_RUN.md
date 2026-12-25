@@ -36,10 +36,9 @@ Expected result: `SMOKE PASS passed=13/13`.
 
 ## 4. Build the Pascal demos
 
-Requirements: FPC 3.2.2, Lazarus with LCL, and Z core units. For the optional Delphi demo, Delphi 37 Win64 (`dcc64`) must be installed.
+Requirements: FPC 3.2.2 and Lazarus with LCL. The complete Z core library is bundled in the repository at `demos\pascal\zcore`. For the optional Delphi demo, Delphi 37 Win64 (`dcc64`) must be installed.
 
 ```powershell
-$env:Z_CORE_DIR = '<directory containing Z.Core.pas>'
 powershell -File demos\pascal\build_demo.ps1
 ```
 

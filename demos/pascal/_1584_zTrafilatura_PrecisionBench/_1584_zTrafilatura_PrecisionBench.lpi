@@ -54,7 +54,7 @@
     </Target>
     <SearchPaths>
       <IncludeFiles Value="$(ProjOutDir)"/>
-      <OtherUnitFiles Value="..\Common;..\Temp\zcore"/>
+      <OtherUnitFiles Value="..\Common;..\zcore"/>
       <UnitOutputDirectory Value="..\Temp\dcu\_1584_zTrafilatura_PrecisionBench"/>
     </SearchPaths>
     <Parsing>
